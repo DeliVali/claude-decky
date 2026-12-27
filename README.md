@@ -2,7 +2,7 @@
 
 Plugin de [Decky Loader](https://decky.xyz) que abre [Claude Code](https://claude.com/claude-code) **dentro de la carpeta de cada juego**, sin salir del modo juego. Le hablas o le escribes: «instálame este mod», «este juego se cierra al abrir», «¿qué Proton le va mejor?».
 
-> No oficial. Sin relación con Anthropic, Valve, ASUS ni Decky. La mayor parte del código se escribió con Claude.
+> No oficial. Sin relación con Anthropic, Valve, ASUS ni Decky.
 
 *[English below](#english)*
 
@@ -46,7 +46,7 @@ npm run check && npm run build
 
 A [Decky Loader](https://decky.xyz) plugin that opens [Claude Code](https://claude.com/claude-code) **inside a game's folder** without leaving Gaming Mode, using text or voice, to install mods and fix compatibility issues.
 
-Unofficial; not affiliated with Anthropic, Valve, ASUS or Decky. Most of the code was written with Claude.
+Unofficial; not affiliated with Anthropic, Valve, ASUS or Decky.
 
 - Opens Claude in the running game's folder or any installed game, including non-Steam ones.
 - Optional: graphics tuning with backups, per-game Lossless Scaling profiles (needs Decky LSFG-VK), automatic TDP.
