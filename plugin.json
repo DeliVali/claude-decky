@@ -1,0 +1,16 @@
+{
+  "name": "Claude Ally",
+  "author": "DeliVali",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "claude",
+      "mods",
+      "proton",
+      "handheld"
+    ],
+    "description": "Abre Claude Code en la carpeta de cada juego, con texto o voz, para instalar mods y arreglar compatibilidad. No oficial.",
+    "image": ""
+  }
+}
